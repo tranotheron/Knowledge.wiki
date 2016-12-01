@@ -4,6 +4,7 @@
 * http://modernjavascript.blogspot.com/2013/08/promisesa-understanding-by-doing.html
 * https://coligo.io/javascript-promises-plain-simple/
 * http://jabberwocky.eu/2013/02/15/promises-in-javascript-with-q/
+* https://www.promisejs.org/implementing/
 
 ### Less advanced:
 
