@@ -1,1 +1,1 @@
-Singleton Design Pattern
+* [Singleton Design Pattern](https://github.com/tranotheron/Knowledge/wiki/Singleton-Design-Pattern)
