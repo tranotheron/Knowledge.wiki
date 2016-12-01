@@ -28,3 +28,65 @@ Welcome to the Knowledge wiki!
         writable: false
     }
 });`
+
+### Classes and inheritance:
+* constructor 
+```
+function Cat() {
+  this.legs = 4;
+  this.sound = 'meow';
+}
+
+Cat.prototype = {
+  getSound: function(){
+    return this.meow;
+  }
+};
+var c = new Cat();
+```
+* inheritance with the `class` keyword
+```
+class Polygon {
+  constructor(height, width) {
+    this.height = height;
+    this.width = width;
+  }
+}
+
+class Square extends Polygon {
+  constructor(sideLength) {
+    super(sideLength, sideLength);
+  }
+  get area() {
+    return this.height * this.width;
+  }
+  set sideLength(newLength) {
+    this.height = newLength;
+    this.width = newLength;
+  }
+}
+
+var square = new Square(2);
+```
+
+* inheritance with cloning the prototype
+```
+var ClassA = function() {
+    this.name = "class A";
+}
+
+ClassA.prototype.print = function() {
+    console.log(this.name);
+}
+
+var ClassB = function() {
+    this.name = "class B";
+    this.surname = "I'm the child";
+}
+
+ClassB.prototype = Object.create(ClassA.prototype);
+
+var b = new ClassB();
+
+b.print();
+```
