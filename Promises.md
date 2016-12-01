@@ -12,5 +12,5 @@
 * http://www.javascriptkit.com/javatutors/javascriptpromises.shtml
 * http://www.edzynda.com/javascript-promises-explained/
 
-Q GitHub: https://github.com/kriskowal/q/blob/v1/q.js
+Q GitHub: https://github.com/kriskowal/q/blob/v1/q.js  
 Standard: https://promisesaplus.com/
