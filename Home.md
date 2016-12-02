@@ -19,7 +19,7 @@ Welcome to the Knowledge wiki!
     enumerable: true,  
     configurable: true   
 });`
-* `Object.defineProperties(newObject,
+* ```Object.defineProperties(newObject,
     { "someKey": {
         value: "test",
         writable: true
@@ -27,7 +27,7 @@ Welcome to the Knowledge wiki!
         value: "test2",
         writable: false
     }
-});`
+});```
 
 ### Classes and inheritance:
 * constructor 
