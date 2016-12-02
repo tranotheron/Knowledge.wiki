@@ -13,12 +13,16 @@ Welcome to the Knowledge wiki!
 ### Defining properties:
 * `newObject.someKey = 'test';`
 * `newObject['someKey'] = 'test';`
-* `Object.defineProperty(newObject, "someKey", {  
+* Object.defineProperty
+```
+Object.defineProperty(newObject, "someKey", {  
     value: "test", 
     writable: true,  
     enumerable: true,  
     configurable: true   
-});`
+});
+```
+
 * Object.defineProperties
 ```
 Object.defineProperties(newObject, {
