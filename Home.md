@@ -19,15 +19,19 @@ Welcome to the Knowledge wiki!
     enumerable: true,  
     configurable: true   
 });`
-* ```Object.defineProperties(newObject,
-    { "someKey": {
+* Object.defineProperties
+```
+Object.defineProperties(newObject, {
+    "someKey": {
         value: "test",
         writable: true
-    }, "anotherKey": {
+    },
+    "anotherKey": {
         value: "test2",
         writable: false
     }
-});```
+});
+```
 
 ### Classes and inheritance:
 * constructor 
