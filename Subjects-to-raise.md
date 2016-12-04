@@ -1,1 +1,2 @@
 * Lambda Functions
+* Duck Typing
