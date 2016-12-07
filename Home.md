@@ -2,6 +2,8 @@ Welcome to the Knowledge wiki!
 * [Design Patterns](https://github.com/tranotheron/Knowledge/wiki/Design-Patterns)
     * [Singleton](https://github.com/tranotheron/Knowledge/wiki/Singleton)
     * [Module](https://github.com/tranotheron/Knowledge/wiki/Module)
+    * [Composite](https://github.com/tranotheron/Knowledge/wiki/Composite)
+    * [Iterator](https://github.com/tranotheron/Knowledge/wiki/Iterator)
 * [Promises](https://github.com/tranotheron/Knowledge/wiki/Promises)
 * [Other Related JS Topics](https://github.com/tranotheron/Knowledge/wiki/Other-related-JS-topics)
 
