@@ -102,7 +102,8 @@ b.print();
 ```  
 
 Reserved words:
-```abstract	arguments	boolean		break		byte
+```
+abstract	arguments	boolean		break		byte
 case		catch		char		class*		const
 continue	debugger	default		delete		do
 double		else		enum*		eval		export*
@@ -114,4 +115,5 @@ package		private		protected	public		return
 short		static		super*		switch		synchronized
 this		throw		throws		transient	true
 try		typeof		var		void		volatile
-while		with		yield```
+while		with		yield
+```
