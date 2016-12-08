@@ -6,3 +6,4 @@
 * Interfaces
 * Inheritance
 * Encapsulation
+* Fluent API
