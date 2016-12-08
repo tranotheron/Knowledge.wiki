@@ -8,3 +8,4 @@
 * Encapsulation
 * Fluent API
 * Functions As First-Class Objects
+* Mutability of Objects
