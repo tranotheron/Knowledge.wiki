@@ -1,11 +1,11 @@
 * Lambda Functions
-* Duck Typing (If it walks like a duck, and quacks like a duck, as far as JS cares, it's a duck.)
+* Duck Typing (_If it walks like a duck, and quacks like a duck, as far as JS cares, it's a duck._)
 * Server-Side Rendering
 * Monkey Patch
 * Turing Completeness
 * Interfaces
 * Inheritance
-* Encapsulation
+* Encapsulation (_Encapsulation can be defined as the hiding of internal data representation and implementation details in an object._)
 * Fluent API
 * Functions As First-Class Objects
 * Mutability of Objects
