@@ -1,5 +1,5 @@
 * Lambda Functions
-* Duck Typing
+* Duck Typing (If it walks like a duck, and quacks like a duck, as far as JS cares, it's a duck.)
 * Server-Side Rendering
 * Monkey Patch
 * Turing Completeness
