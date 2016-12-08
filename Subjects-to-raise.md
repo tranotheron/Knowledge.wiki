@@ -11,3 +11,4 @@
 * Mutability of Objects
 * Introspection (https://cl.ly/0k2i082B330s)
 * Reflection (https://cl.ly/0k2i082B330s)
+* [SOLID](https://github.com/tranotheron/Knowledge/wiki/SOLID)
