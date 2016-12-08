@@ -1,2 +1,5 @@
 * [The Single Responsibility Principle](http://aspiringcraftsman.com/2011/12/08/solid-javascript-single-responsibility-principle/)
 * [The Open/Closed Principle](http://aspiringcraftsman.com/2011/12/19/solid-javascript-the-openclosed-principle/)
+* [The Liskov Substitution Principle](http://aspiringcraftsman.com/2011/12/31/solid-javascript-the-liskov-substitution-principle/)
+* [The Interface Segregation Principle](http://aspiringcraftsman.com/2012/01/08/solid-javascript-the-interface-segregation-principle/)
+* [The Dependency Inversion Principle](http://aspiringcraftsman.com/2012/01/22/solid-javascript-the-dependency-inversion-principle/)
