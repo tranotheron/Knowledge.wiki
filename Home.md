@@ -118,4 +118,6 @@ while, 		with, 		yield```
  
 **Clousure**: a protected variable space, created by using nested functions  
   
-JavaScript is lexically scoped, which means that functions run in the scope they are defined in, not the scope they are executed in.
+JavaScript is lexically scoped, which means that functions run in the scope they are defined in, not the scope they are executed in.  
+  
+In JavaScript, only functions have scope; that is to say, a variable declared within a function is not accessible outside of that function.
