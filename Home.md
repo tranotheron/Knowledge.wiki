@@ -116,4 +116,6 @@ this, 		throw, 		throws, 	transient, 	true,
 try, 		typeof, 	var, 		void, 		volatile, 
 while, 		with, 		yield```  
  
-**Clousure**: a protected variable space, created by using nested functions
+**Clousure**: a protected variable space, created by using nested functions  
+  
+JavaScript is lexically scoped, which means that functions run in the scope they are defined in, not the scope they are executed in.
