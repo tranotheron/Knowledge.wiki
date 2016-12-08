@@ -7,3 +7,4 @@
 * Inheritance
 * Encapsulation
 * Fluent API
+* Functions As First-Class Objects
