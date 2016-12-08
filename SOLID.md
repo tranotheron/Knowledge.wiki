@@ -1,0 +1,1 @@
+* [The Single Responsibility Principle](http://aspiringcraftsman.com/2011/12/08/solid-javascript-single-responsibility-principle/)
