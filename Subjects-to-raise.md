@@ -13,3 +13,4 @@
 * Reflection (https://cl.ly/0k2i082B330s)
 * [SOLID](https://github.com/tranotheron/Knowledge/wiki/SOLID)
 * Accessor, Mutator (https://cl.ly/3G221U0x3v2t)
+* Lexically Scope (https://cl.ly/1f2K2D0s0t25) 
