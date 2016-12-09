@@ -15,3 +15,4 @@
 * Accessor, Mutator (https://cl.ly/3G221U0x3v2t)
 * Lexically Scope (https://cl.ly/1f2K2D0s0t25)
 * Privileged Methods (https://cl.ly/3k0C1R1M1c1D)
+* Classical Inheritance vs Prototypal Inheritance
