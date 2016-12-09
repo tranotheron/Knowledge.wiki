@@ -17,3 +17,4 @@
 * Privileged Methods (https://cl.ly/3k0C1R1M1c1D)
 * Classical Inheritance vs Prototypal Inheritance
 * Protected Methods (https://cl.ly/0E0A3P381W0H)
+* Mixin Classes (https://cl.ly/1v0p312M3k26)
