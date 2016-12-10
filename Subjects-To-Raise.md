@@ -24,4 +24,4 @@
 * Run-time (https://en.wikipedia.org/wiki/Run_time_(program_lifecycle_phase))
 * First-class functions
 * Polymorphism
-* Memoizing (https://cl.ly/311s3Z2N1x1t)
+* Memoizing (https://cl.ly/311s3Z2N1x1t  https://cl.ly/3a0q2t1D3a1L)
