@@ -5,7 +5,7 @@
 * Turing Completeness
 * Interfaces
 * Inheritance
-* Encapsulation (_Encapsulation can be defined as the hiding of internal data representation and implementation details in an object._)
+* Encapsulation (_Encapsulation can be defined as the hiding of internal data representation and implementation details in an object._ - https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
 * Fluent API
 * Functions As First-Class Objects
 * Mutability of Objects
