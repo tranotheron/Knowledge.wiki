@@ -19,3 +19,4 @@
 * Protected Methods (https://cl.ly/0E0A3P381W0H)
 * Mixin Classes (https://cl.ly/1v0p312M3k26)
 * Lazy Instantiation (https://cl.ly/3O3p372x1X1p)
+* Alias (https://cl.ly/311z1q0x473e)
