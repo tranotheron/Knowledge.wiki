@@ -5,3 +5,4 @@
 * [JavaScript isn't Scheme](http://journal.stuffwithstuff.com/2013/07/18/javascript-isnt-scheme/)
 * http://peter.michaux.ca/articles/the-window-onload-problem-still
 * http://softwareengineering.stackexchange.com/questions/144326/try-catch-in-javascript-isnt-it-a-good-practice
+* http://kangax.github.io/compat-table/es5/
