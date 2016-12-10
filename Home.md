@@ -120,4 +120,6 @@ while, 		with, 		yield```
   
 JavaScript is lexically scoped, which means that functions run in the scope they are defined in, not the scope they are executed in.  
   
-In JavaScript, only functions have scope; that is to say, a variable declared within a function is not accessible outside of that function.
+In JavaScript, only functions have scope; that is to say, a variable declared within a function is not accessible outside of that function.  
+  
+Different name for **Object Literal** is **Object Initialiser**
