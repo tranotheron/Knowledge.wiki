@@ -6,3 +6,4 @@
 * http://peter.michaux.ca/articles/the-window-onload-problem-still
 * http://softwareengineering.stackexchange.com/questions/144326/try-catch-in-javascript-isnt-it-a-good-practice
 * http://kangax.github.io/compat-table/es5/
+* [Operator precedence](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Operator_Precedence#Table)
