@@ -4,3 +4,4 @@
 * [JavaScript: The World's Most Misunderstood Programming Language - Douglas Crockford](http://www.crockford.com/javascript/javascript.html)
 * [JavaScript isn't Scheme](http://journal.stuffwithstuff.com/2013/07/18/javascript-isnt-scheme/)
 * http://peter.michaux.ca/articles/the-window-onload-problem-still
+* http://softwareengineering.stackexchange.com/questions/144326/try-catch-in-javascript-isnt-it-a-good-practice
