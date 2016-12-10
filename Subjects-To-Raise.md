@@ -27,3 +27,4 @@
 * Memoizing (https://cl.ly/311s3Z2N1x1t  https://cl.ly/3a0q2t1D3a1L)
 * Descriptors
 * Statement / Expression
+* void (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/void http://stackoverflow.com/questions/1291942/what-does-javascriptvoid0-mean)
