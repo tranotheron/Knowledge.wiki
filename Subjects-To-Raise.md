@@ -23,3 +23,4 @@
 * Branching (https://cl.ly/1V3G1S3b0b2u)
 * Run-time (https://en.wikipedia.org/wiki/Run_time_(program_lifecycle_phase))
 * First-class functions
+* Polymorphism
