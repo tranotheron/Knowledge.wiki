@@ -32,3 +32,4 @@
 * Convenient Methods (https://cl.ly/1Q421Z2O0g3O)
 * DHTML
 * Browser Sniffing (https://www.sitepoint.com/why-browser-sniffing-stinks/)
+* Virtual DOM (https://medium.com/@deathmood/how-to-write-your-own-virtual-dom-ee74acc13060#.xymzhcguq https://medium.com/@deathmood/write-your-virtual-dom-2-props-events-a957608f5c76#.mewou8f5v)
