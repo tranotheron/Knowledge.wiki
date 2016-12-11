@@ -30,3 +30,4 @@
 * void (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/void http://stackoverflow.com/questions/1291942/what-does-javascriptvoid0-mean)
 * Monads (https://en.wikipedia.org/wiki/Monad_(functional_programming) https://curiosity-driven.org/monads-in-javascript)
 * Convenient Methods (https://cl.ly/1Q421Z2O0g3O)
+* DHTML
