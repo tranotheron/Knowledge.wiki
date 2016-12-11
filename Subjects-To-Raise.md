@@ -1,7 +1,7 @@
 * Lambda Functions
 * Duck Typing (_If it walks like a duck, and quacks like a duck, as far as JS cares, it's a duck._)
 * Server-Side Rendering
-* Monkey Patch
+* Monkey Patching (http://me.dt.in.th/page/JavaScript-override/)
 * Turing Completeness
 * Interfaces
 * Inheritance
