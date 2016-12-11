@@ -8,3 +8,4 @@
 * http://kangax.github.io/compat-table/es5/
 * [Operator precedence](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Operator_Precedence#Table)
 * [Measuring JavaScript Functions Performance](https://www.sitepoint.com/measuring-javascript-functions-performance/) - https://benchmarkjs.com/docs
+* http://keycode.info/
