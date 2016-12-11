@@ -31,3 +31,4 @@
 * Monads (https://en.wikipedia.org/wiki/Monad_(functional_programming) https://curiosity-driven.org/monads-in-javascript)
 * Convenient Methods (https://cl.ly/1Q421Z2O0g3O)
 * DHTML
+* Browser Sniffing (https://www.sitepoint.com/why-browser-sniffing-stinks/)
