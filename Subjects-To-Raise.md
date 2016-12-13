@@ -35,3 +35,4 @@
 * Virtual DOM (https://medium.com/@deathmood/how-to-write-your-own-virtual-dom-ee74acc13060#.xymzhcguq https://medium.com/@deathmood/write-your-virtual-dom-2-props-events-a957608f5c76#.mewou8f5v)
 * Sellsian approach
 * Imperative Programming
+* Declarative Programming
