@@ -36,3 +36,4 @@
 * Sellsian approach
 * Imperative Programming
 * Declarative Programming
+* Single Source of Truth
