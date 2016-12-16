@@ -37,3 +37,4 @@
 * Imperative Programming
 * Declarative Programming
 * Single Source of Truth
+* Technical Debt
