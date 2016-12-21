@@ -39,3 +39,4 @@
 * Single Source of Truth
 * Technical Debt
 * Unobtrusive JavaScript
+* YAGNI (https://en.wikipedia.org/wiki/You_aren't_gonna_need_it)
